@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dharana Dharshini - Interactive Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Background elements (scattered across full 16000px) -->
+        <!-- Just doing a few for flavor or rely on generated -->
+        <div class="cloud" style="top: 20px; left: 100px;"></div>
+        <div class="cloud" style="top: 50px; left: 600px;"></div>
+        <div class="cloud" style="top: 30px; left: 1200px;"></div>
+        <div class="cloud" style="top: 70px; left: 2300px;"></div>
+        <div class="cloud" style="top: 20px; left: 3300px;"></div>
+        <div class="cloud" style="top: 60px; left: 4500px;"></div>
+        
+        <div class="bush" style="bottom: 40px; left: 300px;"></div>
+        <div class="bush" style="bottom: 40px; left: 900px;"></div>
+        <div class="bush" style="bottom: 40px; left: 1500px;"></div>
+        <div class="bush" style="bottom: 40px; left: 2400px;"></div>
+        <div class="bush" style="bottom: 40px; left: 3400px;"></div>
+        <div class="bush" style="bottom: 40px; left: 4000px;"></div>
+
+        <!-- Sections / "Levels" OVERWORLD -->
+        <div class="section overworld-section" id="intro" style="left: 0;">
+            <div class="content-box" style="padding-top: 15vh;">
+                <h1>DHARANA DHARSHINI</h1>
+                <p style="font-size: 1.5rem; color: #fff;">Aspiring AI Student</p>
+                <div style="max-width: 800px; margin: 25px auto; background: rgba(0,0,0,0.4); padding: 20px; border-radius: 10px; border: 2px dashed #ffd700;">
+                    <p style="font-size: 1rem; line-height: 1.6; color: #fff; text-shadow: 2px 2px #000;">Passionate about software development and deep learning, eager to apply strong programming and problem-solving skills to build intelligent solutions and contribute to innovative projects.</p>
+                </div>
+                <div class="coin-block blink">HIT SPACE TO START</div>
+                <p class="controls-hint">Use ⬅️ ➡️ to move, SPACE to jump!</p>
+            </div>
+        </div>
+
+        <!-- WARP ZONE: PIPES TO SUB-SECTIONS -->
+        <div class="section overworld-section" style="left: 1600px; width:150px;">
+            <h3 style="text-align:center; font-size:0.8rem; margin-bottom: 90px; color:#ffd700; text-shadow:2px 2px #000;">EDUCATION</h3>
+            <p class="blink" style="text-align:center; font-size:0.5rem; margin-bottom: 20px;">PRESS DOWN ↓</p>
+            <div class="pipe" style="bottom: 40px; left: 25px;"></div>
+        </div>
+
+        <div class="section overworld-section" style="left: 2100px; width:150px;">
+            <h3 style="text-align:center; font-size:0.8rem; margin-bottom: 90px; color:#ffd700; text-shadow:2px 2px #000;">SKILLS</h3>
+            <p class="blink" style="text-align:center; font-size:0.5rem; margin-bottom: 20px;">PRESS DOWN ↓</p>
+            <div class="pipe" style="bottom: 40px; left: 25px;"></div>
+        </div>
+
+        <div class="section overworld-section" style="left: 2600px; width:150px;">
+            <h3 style="text-align:center; font-size:0.8rem; margin-bottom: 90px; color:#ffd700; text-shadow:2px 2px #000;">PROJECTS</h3>
+            <p class="blink" style="text-align:center; font-size:0.5rem; margin-bottom: 20px;">PRESS DOWN ↓</p>
+            <div class="pipe" style="bottom: 40px; left: 25px;"></div>
+        </div>
+
+        <div class="section overworld-section" style="left: 3100px; width:150px;">
+            <h3 style="text-align:center; font-size:0.8rem; margin-bottom: 90px; color:#ffd700; text-shadow:2px 2px #000;">PAPERS</h3>
+            <p class="blink" style="text-align:center; font-size:0.5rem; margin-bottom: 20px;">PRESS DOWN ↓</p>
+            <div class="pipe" style="bottom: 40px; left: 25px;"></div>
+        </div>
+
+        <div class="section overworld-section" style="left: 3600px; width:150px;">
+            <h3 style="text-align:center; font-size:0.6rem; margin-bottom: 90px; color:#ffd700; text-shadow:2px 2px #000;">CERTIFICATES</h3>
+            <p class="blink" style="text-align:center; font-size:0.5rem; margin-bottom: 20px;">PRESS DOWN ↓</p>
+            <div class="pipe" style="bottom: 40px; left: 25px;"></div>
+        </div>
+
+        <!-- OVERWORLD ENDING (CONTACT) -->
+        <div class="section overworld-section" id="contact" style="left: 4800px;">
+            <div class="castle">
+                <div class="castle-flag-container" id="castle-flag">
+                    <div class="pole"></div>
+                    <div class="flag-banner"></div>
+                </div>
+            </div>
+            <div class="mario-brick-box" style="margin-left: -100px;">
+                <h2>CONTACT</h2>
+                <p style="font-size: 0.9rem;">Email: dharanadharshinir.20@gmail.com</p>
+                <p style="font-size: 0.9rem;">Phone: +919442353754</p>
+                <p style="font-size: 0.9rem;">Github: dharana20</p>
+            </div>
+            <div class="flagpole" style="bottom: 40px; left: -300px;">
+                <div class="flag" id="pole-flag"></div>
+            </div>
+        </div>
+
+
+        <!-- === UNDERGROUND LEVELS === -->
+        
+        <!-- EDUCATION TUNNEL (6000) -->
+        <div class="section underground-section" style="left: 6000px;">
+            <!-- Drop in -->
+            <div class="pipe" style="top: -20px; left: 100px; transform: scaleY(-1);"></div>
+            <div class="mario-brick-box underground-box" style="margin-left: 300px; width: 600px;">
+                <h2 style="color: #4bd800;">EDUCATION</h2>
+                <div style="text-align:left; margin: 20px;">
+                    <h3 style="color:#ffd700; font-size:1.2rem; margin-bottom:10px;">Bachelors in AIDS</h3>
+                    <p style="font-size: 0.9rem; line-height:1.6;">Kongu Engineering College, Erode<br>2023-2027</p>
+                    
+                    <h3 style="color:#ffd700; font-size:1.2rem; margin-top:30px; margin-bottom:10px;">HSC</h3>
+                    <p style="font-size: 0.9rem; line-height:1.6;">Kalaimagal Kalvi Nilayam Girls Matriculation, Erode<br>2021-2023</p>
+                    
+                    <h3 style="color:#ffd700; font-size:1.2rem; margin-top:30px; margin-bottom:10px;">SSLC</h3>
+                    <p style="font-size: 0.9rem; line-height:1.6;">Kalaimagal Kalvi Nilayam Girls Matriculation, Erode<br>2020-2021</p>
+                </div>
+            </div>
+            <!-- Exit -->
+            <div class="pipe" style="bottom: 40px; left: 1000px;">
+                 <p class="blink" style="position:absolute; top:-40px; left:-50px; width:200px; font-size:0.6rem; text-align:center;">EXIT ↑ PRESS DOWN</p>
+            </div>
+        </div>
+
+        <!-- SKILLS TUNNEL (8000) -->
+        <div class="section underground-section" style="left: 8000px;">
+            <div class="pipe" style="top: -20px; left: 100px; transform: scaleY(-1);"></div>
+            <div class="mario-brick-box underground-box" style="margin-left: 300px;">
+                <h2 style="color: #4bd800;">SKILLS & INTERESTS</h2>
+                <ul class="pixel-list">
+                    <li>Java & Python</li>
+                    <li>Canva & Adaptability</li>
+                    <li>Active Listener</li>
+                    <li style="color:#ffd700; margin-top:20px;">Interests:</li>
+                    <li>Deep Learning</li>
+                    <li>Machine Learning</li>
+                </ul>
+            </div>
+            <div class="pipe" style="bottom: 40px; left: 1000px;">
+                <p class="blink" style="position:absolute; top:-40px; left:-50px; width:200px; font-size:0.6rem; text-align:center;">EXIT ↑ PRESS DOWN</p>
+            </div>
+        </div>
+
+        <!-- PROJECTS TUNNEL (10000) -->
+        <div class="section underground-section" style="left: 10000px;">
+            <div class="pipe" style="top: -20px; left: 100px; transform: scaleY(-1);"></div>
+            <div class="mario-brick-box underground-box" style="margin-left: 300px; width: 800px; padding: 20px;">
+                <h2 style="color: #4bd800;">PROJECTS</h2>
+                <div class="project-item" style="text-align:left; margin-bottom:20px; padding:10px; border:2px dashed #4bd800;">
+                    <h3 style="color:#ffd700; font-size:1rem; margin-bottom:10px;">Medicine Tracker</h3>
+                    <p style="font-size:0.7rem; line-height:1.4;">Built a medicine tracker application to help users manage prescriptions and reminders. Designed features for timely notifications, dosage tracking, and improved medication adherence.</p>
+                </div>
+                <div class="project-item" style="text-align:left; margin-bottom:20px; padding:10px; border:2px dashed #4bd800;">
+                    <h3 style="color:#ffd700; font-size:1rem; margin-bottom:10px;">Diabetic Retinopathy Detection</h3>
+                    <p style="font-size:0.7rem; line-height:1.4;">Developed deep learning models for diabetic retinopathy detection from retinal images. Applied CNN-based techniques to identify disease stages and support early diagnosis.</p>
+                </div>
+                <div class="project-item" style="text-align:left; padding:10px; border:2px dashed #4bd800;">
+                    <h3 style="color:#ffd700; font-size:1rem; margin-bottom:10px;">Earthquake Prediction using ML</h3>
+                    <p style="font-size:0.7rem; line-height:1.4;">Applied machine learning to earthquake prediction by analyzing seismic data and historical records. Built models to detect patterns, estimate risks, and support early warning systems.</p>
+                </div>
+            </div>
+            <div class="pipe" style="bottom: 40px; left: 1200px;">
+                <p class="blink" style="position:absolute; top:-40px; left:-50px; width:200px; font-size:0.6rem; text-align:center;">EXIT ↑ PRESS DOWN</p>
+            </div>
+        </div>
+
+        <!-- PAPERS TUNNEL (12000) -->
+        <div class="section underground-section" style="left: 12000px;">
+            <div class="pipe" style="top: -20px; left: 100px; transform: scaleY(-1);"></div>
+            <div class="mario-brick-box underground-box" style="margin-left: 300px; width: 800px; padding: 20px;">
+                <h2 style="color: #4bd800;">PAPER PRESENTED</h2>
+                <div class="project-item" style="text-align:left; margin-bottom:20px; padding:10px;">
+                    <h3 style="color:#ffd700; font-size:1rem; margin-bottom:10px;">Email Spam Classification</h3>
+                    <p style="font-size:0.8rem; line-height:1.4;">- Synergize, Kongu Engineering College</p>
+                </div>
+                <div class="project-item" style="text-align:left; margin-bottom:20px; padding:10px;">
+                    <h3 style="color:#ffd700; font-size:1rem; margin-bottom:10px;">Neural Networks</h3>
+                    <p style="font-size:0.8rem; line-height:1.4;">- Newell’s, Kongu Engineering College</p>
+                </div>
+                <div class="project-item" style="text-align:left; padding:10px;">
+                    <h3 style="color:#ffd700; font-size:1rem; margin-bottom:10px;">AI in Wearables</h3>
+                    <p style="font-size:0.8rem; line-height:1.4;">- Eco fest, Kongu Engineering College</p>
+                </div>
+            </div>
+            <div class="pipe" style="bottom: 40px; left: 1200px;">
+                <p class="blink" style="position:absolute; top:-40px; left:-50px; width:200px; font-size:0.6rem; text-align:center;">EXIT ↑ PRESS DOWN</p>
+            </div>
+        </div>
+
+        <!-- CERTIFICATES TUNNEL (14000) -->
+        <div class="section underground-section" style="left: 14000px;">
+            <div class="pipe" style="top: -20px; left: 100px; transform: scaleY(-1);"></div>
+            <div class="mario-brick-box underground-box" style="margin-left: 300px; width: 800px; padding: 20px;">
+                <h2 style="color: #4bd800;">CERTIFICATION</h2>
+                <ul class="pixel-list" style="color: white; font-size: 0.9rem; line-height: 1.8;">
+                    <li style="margin-bottom: 20px;">Oracle Apex Cloud Developer</li>
+                    <li>Design and Implementation of Human Computer Interface</li>
+                </ul>
+            </div>
+            <div class="pipe" style="bottom: 40px; left: 1200px;">
+                <p class="blink" style="position:absolute; top:-40px; left:-50px; width:200px; font-size:0.6rem; text-align:center;">EXIT ↑ PRESS DOWN</p>
+            </div>
+        </div>
+
+        <!-- The Player -->
+        <div id="mario" class="mario-idle"></div>
+        
+        <!-- Ground -->
+        <div class="ground-container">
+            <div class="ground"></div>
+        </div>
+    </div>
+
+    <!-- Mobile Controls -->
+    <div class="mobile-controls">
+        <button id="btn-left">◀</button>
+        <button id="btn-down">▼</button>
+        <button id="btn-jump">▲</button>
+        <button id="btn-right">▶</button>
+    </div>
+
+    <!-- Celebration Screen -->
+    <div id="thank-you-screen">
+        <h2>THANK YOU FOR VISITING!</h2>
+        <p>Let's build something amazing together.</p>
+        <button class="btn" onclick="location.reload()" style="margin-top: 20px; padding: 10px 20px;">Play Again</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
